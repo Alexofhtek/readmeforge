@@ -27,6 +27,17 @@ cd readmeforge
 
 GitHub Pages publishes the repository root from the `main` branch.
 
+## Keyboard shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| `Ctrl+Z` or `⌘+Z` | Undo the last workspace change. |
+| `Ctrl+Y`, `⌘+Y`, `Ctrl+Shift+Z`, or `⌘+Shift+Z` | Redo an undone workspace change. |
+| `Esc` | Close the release notes or dismiss the reset confirmation without resetting. |
+
+Workspace undo and redo are ignored while focus is in an input, text area,
+or dropdown. Move focus outside the field to use them.
+
 ## Contributing
 
 Bug reports, feature suggestions, and pull requests are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md) and check the open issues for beginner-friendly tasks.
